@@ -1,0 +1,35 @@
+## Interface: 120105, 120100
+## Title: Pet Journal Plus
+## Notes: A better pet journal: search, sort and filter your pets, see what's missing and where to get it, save teams that load when you target a tamer, and track your collection.
+## Author: Scrooge-McDucks
+## Version: 0.1.0
+## X-License: MIT
+## SavedVariables: PetJournalPlusDB
+## OptionalDeps: BattlePetBreedID
+
+## AddonCompartmentFunc: PetJournalPlus_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: PetJournalPlus_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: PetJournalPlus_OnAddonCompartmentLeave
+## IconTexture: Interface\Icons\PetJournalPortrait
+## Category: Collections
+
+config.lua
+utils.lua
+data.lua
+sources.lua
+collection.lua
+filters.lua
+stats.lua
+teams.lua
+ui\widgets.lua
+ui\card.lua
+ui\frame.lua
+ui\tab_collection.lua
+ui\tab_missing.lua
+ui\tab_teams.lua
+ui\tab_stats.lua
+ui\journal.lua
+options.lua
+events.lua
+commands.lua
+init.lua
