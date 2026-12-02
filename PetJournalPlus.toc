@@ -1,8 +1,8 @@
-## Interface: 120105, 120100
+## Interface: 120107, 120105, 120100
 ## Title: Pet Journal Plus
 ## Notes: A better pet journal: search, sort and filter your pets, see what's missing and where to get it, save teams that load when you target a tamer, and track your collection.
 ## Author: Scrooge-McDucks
-## Version: 0.1.0
+## Version: 0.1.1
 ## X-License: MIT
 ## SavedVariables: PetJournalPlusDB
 ## OptionalDeps: BattlePetBreedID

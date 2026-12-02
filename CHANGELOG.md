@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Updated for patch 12.1.7.
+
 ## 0.1.0
 
 First version.
